@@ -1,0 +1,86 @@
+{
+  "reference_date": "2026-12-17",
+  "routines": [
+    {
+      "relationship": "Partner",
+      "task": "Screen-free dinner and talk",
+      "kind": "quality",
+      "weekday": 3,
+      "time": "19:30",
+      "minutes": 60,
+      "done": true
+    },
+    {
+      "relationship": "Partner",
+      "task": "Weekly check-in: needs and appreciation",
+      "kind": "checkin",
+      "weekday": 6,
+      "time": "10:00",
+      "minutes": 30,
+      "done": false
+    },
+    {
+      "relationship": "Best friend",
+      "task": "Call and really listen",
+      "kind": "checkin",
+      "weekday": 2,
+      "time": "18:00",
+      "minutes": 25,
+      "done": true
+    },
+    {
+      "relationship": "Best friend",
+      "task": "Walk together",
+      "kind": "quality",
+      "weekday": 5,
+      "time": "09:00",
+      "minutes": 45,
+      "done": false
+    },
+    {
+      "relationship": "Sister",
+      "task": "Message of appreciation",
+      "kind": "appreciation",
+      "weekday": 1,
+      "time": "12:00",
+      "minutes": 5,
+      "done": true
+    },
+    {
+      "relationship": "Sister",
+      "task": "Repair talk after the argument",
+      "kind": "repair",
+      "weekday": 2,
+      "time": "20:00",
+      "minutes": 40,
+      "done": false
+    },
+    {
+      "relationship": "Mother",
+      "task": "Sunday lunch call",
+      "kind": "quality",
+      "weekday": 6,
+      "time": "12:30",
+      "minutes": 35,
+      "done": false
+    },
+    {
+      "relationship": "Mother",
+      "task": "Help with paperwork",
+      "kind": "care",
+      "weekday": 3,
+      "time": "15:00",
+      "minutes": 50,
+      "done": true
+    },
+    {
+      "relationship": "Neighbor",
+      "task": "Thank-you note for the plants",
+      "kind": "appreciation",
+      "weekday": 4,
+      "time": "17:00",
+      "minutes": 10,
+      "done": false
+    }
+  ]
+}
